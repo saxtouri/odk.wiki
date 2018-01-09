@@ -9,6 +9,6 @@ ODK has two roles:
 2. An algorithm that suggests a distribution of positions to candidates, based on the candidate ranking and preferences.
 
 #History
-ODK was initially designed as a favor to a friend, aiming to make the life of the Ministry of Education employes less miserable.
+ODK was initially designed as a favour to a friend, aiming to make the life of the Ministry of Education employees less miserable.
 
-The employes at the regional offices of the Greek Ministry of Education are frequently required to fill in teaching positions at the schools of their vicinity, by utilizing available candidates from the long list of unemployed substitute teachers. They often whine about this and they sometimes wish there would be some kind of software to help them sort this mess out.
+The employees at the regional offices of the Greek Ministry of Education are frequently required to fill in teaching positions at the schools of their vicinity, by utilizing available candidates from the long list of unemployed substitute teachers. They often whine about this and they sometimes wish there would be some kind of software to help them sort this mess out.
