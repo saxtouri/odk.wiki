@@ -2,9 +2,9 @@
 ODK stands for "Odhgos Dianomhs Kenwn" or «Οδηγός Διανομής Κενών». Does this look Greek to you? That's only because it **is** Greek. It means "Position Distribution Guide" or "Position Distribution Helper".
 
 # What does it do?
-Imagine some institutions (e.g., schools) with some open positions (e.g., teaching positions). Now, imagine some candidates for them (e.g., substitute teachers). How are you going to distribute the positions to the candidates?
+Imagine some institutions (e.g., schools) with a number open positions (e.g., teaching positions - κενά). Now, imagine some candidates (e.g., substitute teachers). How are you going to distribute the candidates to the positions? ODK does that.
 
-ODK has two roles:
+Actually, ODK does two things:
 1. A registry of institutions, candidate ranking, and candidate applications.
 2. An algorithm that suggests a distribution of positions to candidates, based on the candidate ranking and preferences.
 
