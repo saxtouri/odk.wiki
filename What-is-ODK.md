@@ -1,5 +1,5 @@
 # What does it mean?
-ODK stands for "Odhgos Dianomhs Kenwn" or «Οδηγός Διανομής Κενών». Does this look Greek to you? It is because it is Greek. It means "Position Distribution Guide" or "Position Distribution Helper".
+ODK stands for "Odhgos Dianomhs Kenwn" or «Οδηγός Διανομής Κενών». Does this look Greek to you? That's only because it **is** Greek. It means "Position Distribution Guide" or "Position Distribution Helper".
 
 # What does it do?
 Imagine some institutions (e.g., schools) with some open positions (e.g., teaching positions). Now, imagine some candidates for them (e.g., substitute teachers). How are you going to distribute the positions to the candidates?
