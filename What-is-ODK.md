@@ -8,7 +8,7 @@ Actually, ODK does two things:
 1. A registry of institutions, candidate ranking, and candidate applications.
 2. An algorithm that suggests a distribution of positions to candidates, based on the candidate ranking and preferences.
 
-# Why did you make this?
+# Why did we create this?
 ODK was initially designed as a favour to a friend, aiming to make the life of the Ministry of Education employees less miserable.
 
 The employees at the regional offices of the Greek Ministry of Education are frequently required to fill in teaching positions at the schools of their vicinity, by utilizing available candidates from the long list of unemployed substitute teachers. They often whine about this and they sometimes wish there would be some kind of software to help them sort this mess out.
